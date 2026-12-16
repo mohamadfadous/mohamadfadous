@@ -1,44 +1,51 @@
-# Hi, I'm Mohamad Fadous 👋
+# Hi, I'm Muhammad Fadous 👋
 
-🎓 Computer Science student at the Academic College of Ramat Gan.
+### Computer Science Student | Software Engineering
 
-💻 Currently building a strong foundation in C++ and Computer Science fundamentals.
+I'm a second-year Computer Science student at Ramat Gan Academic College, passionate about software engineering and solving real-world problems through technology.
 
-## 🚀 Currently Learning
+## 💻 Technical Skills
 
 - C++
-- Object-Oriented Programming
+- Python
+- JavaScript, HTML & CSS
+- Object-Oriented Programming (OOP)
 - Data Structures & Algorithms
-- Linear Algebra
+- Git & GitHub
 - Problem Solving
 
-## 🧠 Data Structures
+## 🚀 Areas of Interest
 
-Currently practicing and implementing:
+- Software Engineering
+- Backend Development
+- Artificial Intelligence
+- Cloud Computing
+- Software Architecture
 
-- Stack
-- Queue
-- Binary Trees
-- Recursion
-- Pointers & Dynamic Memory
-- Algorithm Complexity
+## 📚 Currently Learning
+
+- Advanced Python Programming
+- Backend Systems and REST APIs
+- Database Management
+- Cloud Technologies
+- AI Integration
 
 ## 🛠️ Projects
 
-### 🎮 Mini Battle Game
-A console-based C++ battle game built using Object-Oriented Programming concepts.
+I develop academic and personal software projects to strengthen my programming, problem-solving, and software design skills.
 
-### 📚 Data Structures in C++
-Implementations and exercises covering fundamental data structures and algorithms.
+Explore my repositories to see my projects and learning progress.
 
-## 🎯 Current Goal
+## 🎯 Career Goals
 
-Continuously improving my programming skills, building practical projects, and preparing for my first software development opportunity.
+- Build reliable and scalable software systems.
+- Develop practical software engineering skills.
+- Gain professional experience in the technology industry.
 
----
+## 🤝 Connect with Me
 
-### Languages
+[LinkedIn](https://www.linkedin.com/in/muhammad-fadous-ab8ab5440/)
 
-Arabic — Native  
-Hebrew — Fluent  
-English — Working proficiency
+📍 Israel
+
+Open to Student Software Engineering Positions & Internships.
