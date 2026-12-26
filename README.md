@@ -1,51 +1,47 @@
 # Hi, I'm Muhammad Fadous 👋
 
-### Computer Science Student | Software Engineering
+🎓 Second-year Computer Science student at Ramat Gan Academic College, Israel.
 
-I'm a second-year Computer Science student at Ramat Gan Academic College, passionate about software engineering and solving real-world problems through technology.
+💻 Interested in software engineering, backend development, and building practical solutions to real-world problems.
 
-## 💻 Technical Skills
+🚀 Currently looking for **Student Software Engineer / Software Developer opportunities**.
 
-- C++
-- Python
-- JavaScript, HTML & CSS
-- Object-Oriented Programming (OOP)
-- Data Structures & Algorithms
-- Git & GitHub
-- Problem Solving
+## 🛠️ Technical Skills
 
-## 🚀 Areas of Interest
+- **Programming:** C++, Python, JavaScript, HTML, CSS
+- **Core Concepts:** Object-Oriented Programming (OOP), Data Structures, Algorithms
+- **Development Tools:** Git, GitHub, VS Code, CMake (beginner)
 
-- Software Engineering
-- Backend Development
-- Artificial Intelligence
-- Cloud Computing
-- Software Architecture
+## 🚀 Featured Projects
+
+### 📦 [Delivery Dispatch Engine](https://github.com/mohamadfadous/DeliveryDispatchEngine)
+A C++17 simulation that assigns delivery orders to available drivers using a greedy algorithm.
+
+- Driver capacity management
+- Distance-based assignment
+- Automated tests with CMake and GitHub Actions
+
+### 🎮 [Mini Battle Game](https://github.com/mohamadfadous/mini-battle-game)
+A console-based C++ game focused on practicing object-oriented programming concepts.
+
+### 📅 [Course Scheduling](https://github.com/mohamadfadous/course-scheduling)
+A C++ academic project exploring course scheduling.
 
 ## 📚 Currently Learning
 
 - Advanced Python Programming
-- Backend Systems and REST APIs
-- Database Management
-- Cloud Technologies
-- AI Integration
+- Software Design and Problem Solving
+- Backend Development Fundamentals
+- Git and Development Workflows
 
-## 🛠️ Projects
+## 🎯 Career Goal
 
-I develop academic and personal software projects to strengthen my programming, problem-solving, and software design skills.
+To grow as a software engineer by strengthening my programming skills, contributing to real-world projects, and gaining hands-on industry experience.
 
-Explore my repositories to see my projects and learning progress.
+## 🤝 Connect With Me
 
-## 🎯 Career Goals
-
-- Build reliable and scalable software systems.
-- Develop practical software engineering skills.
-- Gain professional experience in the technology industry.
-
-## 🤝 Connect with Me
-
-[LinkedIn](https://www.linkedin.com/in/muhammad-fadous-ab8ab5440/)
+[LinkedIn](https://www.linkedin.com/in/muhammad-fadous-ab8ab5440/) | [GitHub](https://github.com/mohamadfadous)
 
 📍 Israel
 
-Open to Student Software Engineering Positions & Internships.
+**Open to Student Software Engineering Positions & Internships.**
